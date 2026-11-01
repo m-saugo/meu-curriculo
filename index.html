@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Matheus Yohan Scramin Saúgo</h1>
+<img src="./img/imagem1.jpg" alt="imagem da minha página" width="150">
+<p>Desenvolvedor Web Front-end</p>
+
+<h2>Contato</h2>
+
+<ul class="contatos">
+    <li>
+        <i data-lucide="phone"></i>
+        <strong>Telefone:</strong> (43) 92003-3689
+    </li>
+    <li>
+        <i data-lucide="mail"></i>
+        <strong>Email:</strong>
+        <a href="mailto:matheussaugo.yss@gmail.com">
+            matheussaugo.yss@gmail.com
+        </a>
+    </li>
+    <li>
+        <i data-lucide="linkedin"></i>
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/matheus-yohan-scramin-saugo/">
+            Meu LinkedIn
+        </a>
+    </li>
+    <li>
+        <i data-lucide="github"></i>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/m-saugo">
+            Meu GitHub
+        </a>
+    </li>
+</ul>
+
+<h2>Habilidades</h2>
+
+<ul>
+    <li>Java</li>
+    <li>HTML5 & CSS3</li>
+    <li>C</li>
+    <li>Git & GitHub</li>
+</ul>
+
+<h2>Resumo</h2>
+
+<p>Estudante do 4º período de Engenharia de Software na Universidade Tecnológica Federal do Paraná (UTFPR), com conhecimentos acadêmicos em HTML, CSS e nas linguagens de programação Java e C. Tenho interesse em desenvolvimento de software e busco oportunidades para aplicar meus conhecimentos, adquirir experiência prática e aprimorar minhas habilidades na área de tecnologia.</p>
+
+<h2>ODS  que pretendo contribuir</h2>
+
+<div style="display: flex; gap: 20px; align-items: flex-start;">
+    <figure style="margin: 0;">
+        <img src="./img/imagem2.svg" alt="Descrição" width="120">
+    </figure>
+    <figure style="margin: 0;">
+        <img src="./img/imagem3.svg" alt="Descrição" width="120">
+    </figure>
+</div>
+
+<h2>Educação</h2>
+
+<h3>Direito</h3>
+<p>UENP | 2023-2024</p>
+<h3>Engenharia de Software</h3>
+<p>UTFPR | 2025-</p>
+
+<button commandfor="modalContato" command="show-modal">Enviar informações de contato</button>
+
+<dialog id="modalContato">
+    <form action="/enviar" method="POST">
+        <h2>Informações de Contato</h2>
+
+        <p>
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+        </p>
+
+        <p>
+            <label for="instagram">Link para o Instagram:</label><br>
+            <input type="url" id="instagram" name="instagram" placeholder="https://instagram.com/seu_usuario" required>
+        </p>
+
+        <p>
+            <label for="whatsapp">Número do WhatsApp:</label><br>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000" required>
+        </p>
+
+        <p>
+            <button type="submit">Enviar</button>
+            <button type="button" commandfor="modalContato" command="close">
+                Fechar
+            </button>
+        </p>
+    </form>
+</dialog>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>

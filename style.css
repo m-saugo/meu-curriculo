@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+body {
+    background-color: #D4CBC4;
+    color: #293438;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin: 40px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #47656E;
+    font-weight: 700;
+    border-bottom: 2px solid #B7C0C1;
+    padding-bottom: 5px;
+}
+
+p {
+    color: #20464C;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #47656E;
+}
+
+
+.contatos {
+    list-style: none;
+    padding-left: 0;
+}
+
+.contatos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.contatos svg {
+    color: #20464C;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.contatos a {
+    color: #20464C;
+    text-decoration: none;
+}
+
+.contatos a:hover {
+    color: #47656E;
+    text-decoration: underline;
+}
