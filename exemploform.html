@@ -8,26 +8,41 @@
 
   <h1>Formulário de Cadastro</h1>
 
-<button id="btnOpen">Entre em Contato</button>
+<button type="button" onclick="document.getElementById('modalContato').showModal()">
+    Enviar informações de contato
+</button>
 
-<dialog id="contactModal">
-  <form id="contactForm">
-    <h3>Fale Conosco</h3>
-    
-    <label for="nome">Nome:</label>
-    <input type="text" id="nome" required>
+<dialog id="modalContato">
+    <form method="dialog">
+        <h2>Informações de Contato</h2>
 
-    <label for="email">E-mail:</label>
-    <input type="email" id="email" required>
+        <p>
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome"
+                placeholder="Seu nome completo" required>
+        </p>
 
-    <label for="mensagem">Mensagem:</label>
-    <textarea id="mensagem" rows="4" required></textarea>
+        <p>
+            <label for="instagram">Link para o Instagram:</label>
+            <input type="url" id="instagram" name="instagram"
+                placeholder="https://instagram.com/seu_usuario" required>
+        </p>
 
-    <div style="margin-top: 15px; display: flex; gap: 10px;">
-      <button type="submit">Enviar</button>
-      <button type="button" id="btnClose">Cancelar</button>
-    </div>
-  </form>
+        <p>
+            <label for="whatsapp">Número do WhatsApp:</label>
+            <input type="tel" id="whatsapp" name="whatsapp"
+                placeholder="(00) 00000-0000" required>
+        </p>
+
+        <div class="botoes-form">
+            <button type="submit">Enviar</button>
+
+            <button type="button"
+                onclick="document.getElementById('modalContato').close()">
+                Fechar
+            </button>
+        </div>
+    </form>
 </dialog>
 
 </body>
